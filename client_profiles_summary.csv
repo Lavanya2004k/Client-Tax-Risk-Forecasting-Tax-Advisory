@@ -1,0 +1,51 @@
+ClientID,ClientName,Industry,EntityType,GrowthPattern,BaseSize,RiskTendency,Management_Quality,Tax_Planning_Sophistication,TotalRiskFlags,Compliance_Score,Turnover,DeductionRatio
+1,"Dixit, Krishnamurthy and Om",Manufacturing,Private Limited,Growing,Small,0.155,0.391,0.272,2.4,66.6,8734626.59,0.332
+2,Rao Inc,Manufacturing,Proprietorship,Stable,Small,0.099,0.451,0.621,1.4,68.5,9304846.686,0.461
+3,Boase Inc,Finance,Proprietorship,Declining,Small,0.075,0.793,0.312,0.6,97.96,8120034.374,0.115
+4,Buch-Brahmbhatt,Pharmaceuticals,Partnership,Growing,Medium,0.099,0.366,0.466,2.6,76.56,76947229.914,0.245
+5,"Tata, Basak and Grover",Textiles,Partnership,Stable,Large,0.304,0.599,0.287,2.0,60.64,192583228.55,0.281
+6,"Hans, Karan and Varkey",Pharmaceuticals,Private Limited,Declining,Large,0.096,0.425,0.249,1.2,85.82,311924661.212,0.236
+7,Guha LLC,Finance,Partnership,Growing,Small,0.142,0.547,0.517,0.6,97.92,9440120.906,0.154
+8,Narayan-Mukherjee,Textiles,LLP,Growing,Large,0.19,0.474,0.856,2.6,56.06,281395644.558,0.368
+9,Pradhan-Sodhi,Manufacturing,LLP,Growing,Small,0.156,0.6,0.389,0.0,80.76,12630021.718,0.32
+10,Date PLC,Finance,Partnership,Stable,Small,0.127,0.834,0.764,0.4,99.82,8452411.202,0.147
+11,Mander Group,Pharmaceuticals,Partnership,Declining,Small,0.065,0.726,0.477,1.4,90.92,8159508.77,0.231
+12,Nigam Group,Construction,LLP,Growing,Large,0.224,0.665,0.384,1.2,61.58,288001625.358,0.356
+13,Mohanty and Sons,Pharmaceuticals,Proprietorship,Growing,Large,0.141,0.621,0.729,0.2,79.98,499127614.306,0.317
+14,Pau Inc,Manufacturing,LLP,Volatile,Large,0.173,0.341,0.467,4.0,60.84,246128798.954,0.324
+15,"Mitra, Sekhon and Halder",Construction,Partnership,Stable,Large,0.587,0.768,0.677,1.4,52.48,319431425.21,0.494
+16,Kannan LLC,Healthcare,Partnership,Volatile,Small,0.08,0.595,0.868,1.8,85.08,15566999.228,0.245
+17,Kari-Bhandari,Healthcare,LLP,Stable,Large,0.126,0.494,0.647,1.0,81.14,200343751.19,0.262
+18,"Sanghvi, Deep and Bassi",Finance,LLP,Growing,Large,0.064,0.92,0.846,2.0,99.32,325537989.96,0.149
+19,"Narayanan, Patla and Mohan",IT,Partnership,Stable,Medium,0.118,0.871,0.782,0.8,96.52,51995707.308,0.188
+20,Yadav-Srinivas,Healthcare,LLP,Stable,Small,0.059,0.776,0.771,0.6,93.42,11007557.512,0.23
+21,Raj-Prabhakar,Retail,LLP,Growing,Medium,0.223,0.643,0.625,1.4,65.04,58330589.504,0.321
+22,"Gulati, Pingle and Shere",Finance,LLP,Volatile,Large,0.094,0.722,0.507,0.4,97.78,320669857.88,0.154
+23,"Gole, Lala and Madan",Construction,Private Limited,Stable,Medium,0.174,0.314,0.588,2.2,45.54,70847947.026,0.502
+24,Wali Group,Finance,Private Limited,Stable,Small,0.029,0.344,0.222,1.0,92.8,10442706.758,0.117
+25,Chand-Dara,Textiles,Private Limited,Declining,Large,0.183,0.616,0.577,2.0,52.38,208708403.6,0.39
+26,Dar PLC,Construction,LLP,Volatile,Small,0.419,0.361,0.661,1.8,49.16,15064659.126,0.491
+27,Ratti-Majumdar,Textiles,Proprietorship,Stable,Large,0.301,0.725,0.652,1.4,66.2,261009701.266,0.367
+28,"Mukhopadhyay, Kalla and Misra",IT,Proprietorship,Stable,Small,0.191,0.425,0.575,0.6,91.14,10567224.486,0.182
+29,Shan-Mital,Retail,Proprietorship,Volatile,Small,0.174,0.868,0.253,1.0,76.44,8499185.264,0.245
+30,"Yohannan, Shan and Prabhu",Manufacturing,Private Limited,Stable,Small,0.142,0.902,0.794,1.2,74.66,14419527.576,0.455
+31,"Sem, Chana and Dugar",Retail,Proprietorship,Growing,Medium,0.276,0.887,0.315,1.4,83.58,53770000.33,0.247
+32,Lad and Sons,IT,Proprietorship,Volatile,Medium,0.108,0.575,0.87,0.8,92.1,92671993.592,0.179
+33,Bhardwaj-Iyengar,Construction,LLP,Growing,Small,0.196,0.676,0.58,2.0,52.34,6571843.81,0.529
+34,"Nair, Subramanian and Naidu",Textiles,Private Limited,Volatile,Large,0.083,0.898,0.572,1.2,78.26,213973332.466,0.35
+35,"Bhandari, Chana and Chand",IT,Private Limited,Stable,Large,0.114,0.344,0.803,2.4,80.6,571131154.426,0.196
+36,Luthra-Mutti,Pharmaceuticals,Private Limited,Growing,Large,0.138,0.686,0.634,2.6,73.98,287035759.306,0.313
+37,Sura Ltd,Pharmaceuticals,Partnership,Growing,Large,0.205,0.766,0.367,1.0,93.0,280582102.834,0.227
+38,Sankaran Ltd,Pharmaceuticals,LLP,Declining,Medium,0.136,0.506,0.726,1.6,75.8,74640386.404,0.316
+39,Sandal-Parsa,Manufacturing,Private Limited,Stable,Small,0.114,0.649,0.554,2.0,69.38,8992423.246,0.468
+40,"Agarwal, Ahluwalia and Ghosh",Retail,Partnership,Growing,Medium,0.328,0.485,0.507,2.4,65.56,56633355.652,0.306
+41,Andra-Raghavan,Healthcare,Private Limited,Declining,Large,0.12,0.367,0.815,2.2,78.54,420631215.726,0.241
+42,"Choudhury, Nadig and Mahal",Healthcare,Private Limited,Growing,Medium,0.147,0.483,0.347,0.6,90.44,90182221.462,0.179
+43,"Bhattacharyya, Chowdhury and Mani",Textiles,LLP,Declining,Large,0.276,0.618,0.834,2.0,64.48,167210076.804,0.368
+44,Raval-Murthy,IT,Private Limited,Declining,Small,0.093,0.302,0.74,1.4,85.14,10343517.174,0.186
+45,Khalsa LLC,Healthcare,LLP,Volatile,Large,0.161,0.306,0.253,1.2,84.44,275505021.512,0.199
+46,Din PLC,Retail,Private Limited,Growing,Medium,0.21,0.383,0.416,3.0,67.82,64818363.386,0.219
+47,"Chadha, Baral and Rajan",IT,Partnership,Growing,Large,0.078,0.367,0.746,2.0,84.72,472332470.568,0.183
+48,Sidhu-Chopra,Pharmaceuticals,LLP,Growing,Small,0.17,0.935,0.768,0.6,87.72,18792183.668,0.313
+49,"Parekh, Ben and Palla",Pharmaceuticals,Private Limited,Declining,Medium,0.055,0.821,0.805,1.2,84.6,67870872.014,0.311
+50,Bala LLC,Finance,Partnership,Stable,Medium,0.053,0.867,0.801,0.6,99.94,61643387.146,0.141

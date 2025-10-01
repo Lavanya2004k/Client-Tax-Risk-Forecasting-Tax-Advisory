@@ -1,0 +1,101 @@
+ClientID,ClientName,Year,Industry,Flag_High_Deduction_Ratio,Flag_Extreme_Deduction_Ratio,Flag_Unusual_Income_Spike,Flag_Extreme_Income_Volatility,Flag_Chronic_Late_Filing,Flag_Penalty_History,Flag_Severe_Compliance_Issues,Flag_High_Cash_Transactions,Flag_Extreme_Cash_Usage,Flag_Poor_Documentation,Flag_Low_Compliance_Score,Flag_Complex_High_Risk,Overall_Risk_Score,Risk_Level
+1,"Gole, Mani and Issac",2021,4,0,0,0,0,1,0,0,0,0,1,0,0,52.8,High
+1,"Gole, Mani and Issac",2022,4,0,0,0,0,1,0,0,0,0,1,0,0,52.8,High
+2,"Agrawal, Saran and Mangat",2021,4,0,0,0,0,0,0,0,0,0,1,0,0,33.8,Medium
+2,"Agrawal, Saran and Mangat",2022,4,0,0,0,0,0,0,0,0,0,1,0,0,33.8,Medium
+3,Gandhi-Tata,2021,1,0,0,1,0,0,0,0,0,0,0,0,0,15.8,Low
+3,Gandhi-Tata,2022,1,0,0,1,0,0,0,0,0,0,0,0,0,15.8,Low
+4,Patla-Palan,2021,2,1,0,0,0,0,0,0,0,0,0,0,0,28.8,Low
+4,Patla-Palan,2022,2,1,0,0,0,0,0,0,0,0,1,1,0,52.8,High
+5,Swaminathan-Saha,2021,2,0,0,1,0,0,0,0,0,0,1,0,0,38.0,Medium
+5,Swaminathan-Saha,2022,2,0,0,1,0,0,0,0,0,0,1,0,0,38.0,Medium
+6,"More, Cherian and Bawa",2021,4,1,0,0,0,0,0,0,0,0,0,0,0,17.0,Low
+6,"More, Cherian and Bawa",2022,4,0,0,0,0,0,0,0,1,0,0,0,0,17.0,Low
+7,Rau PLC,2021,4,0,0,1,1,0,0,0,0,0,0,0,0,28.2,Low
+7,Rau PLC,2022,4,0,0,1,1,0,0,0,0,0,0,0,0,28.2,Low
+8,"Kade, Sachdev and Wable",2021,7,1,0,1,0,0,0,0,1,0,1,0,0,69.5,High
+8,"Kade, Sachdev and Wable",2022,7,1,0,1,0,0,0,0,1,0,1,1,0,81.5,Critical
+9,"Pandey, Pillay and Chakraborty",2021,2,0,0,1,0,1,0,0,0,0,1,0,0,64.5,High
+9,"Pandey, Pillay and Chakraborty",2022,2,1,0,1,0,1,0,0,1,0,1,1,0,100.0,Critical
+10,"Tripathi, Cheema and Verma",2021,7,0,0,1,0,0,0,0,0,0,1,0,0,28.0,Low
+10,"Tripathi, Cheema and Verma",2022,7,0,0,1,0,0,0,0,1,0,1,0,0,40.0,Medium
+11,"Butala, Varughese and Pandit",2021,4,0,0,1,1,1,0,0,0,0,1,0,0,74.5,Critical
+11,"Butala, Varughese and Pandit",2022,4,0,0,1,1,1,1,0,0,0,0,1,0,100.0,Critical
+12,Chauhan-Dixit,2021,2,0,0,0,0,0,0,0,0,0,0,0,0,4.0,Low
+12,Chauhan-Dixit,2022,2,0,0,0,0,0,0,0,0,0,0,0,0,4.0,Low
+13,Bhavsar-Sachdev,2021,7,0,0,1,1,0,1,0,1,0,1,0,0,83.7,Critical
+13,Bhavsar-Sachdev,2022,7,0,0,1,1,0,0,0,1,0,0,0,0,37.5,Medium
+14,"Garde, Sama and Baral",2021,7,0,0,1,0,1,0,0,1,0,1,1,0,95.5,Critical
+14,"Garde, Sama and Baral",2022,7,0,0,1,0,1,0,0,0,0,1,1,0,83.5,Critical
+15,Goyal-Krish,2021,2,0,0,1,0,0,0,0,0,0,0,0,0,26.8,Low
+15,Goyal-Krish,2022,2,0,0,1,0,0,0,0,0,0,0,0,0,26.8,Low
+16,"De, Chacko and Nazareth",2021,5,0,0,1,0,0,0,0,0,0,1,0,0,26.8,Low
+16,"De, Chacko and Nazareth",2022,5,0,0,1,0,0,0,0,0,0,0,0,0,14.8,Low
+17,Narain Group,2021,3,0,0,1,0,0,0,0,0,0,0,0,0,31.8,Medium
+17,Narain Group,2022,3,0,0,1,0,0,0,0,0,0,0,0,0,31.8,Medium
+18,"Oommen, Dhingra and Subramaniam",2021,4,0,0,0,0,1,1,0,0,0,1,1,0,100.0,Critical
+18,"Oommen, Dhingra and Subramaniam",2022,4,0,0,0,0,1,0,0,0,0,1,0,0,49.5,Medium
+19,Dugar-Zacharia,2021,3,1,0,0,0,0,1,0,0,0,1,0,0,100.0,Critical
+19,Dugar-Zacharia,2022,3,0,0,0,0,0,1,0,0,0,1,0,0,100.0,Critical
+20,Sachdeva Inc,2021,2,0,0,0,0,0,0,0,0,0,1,0,0,14.8,Low
+20,Sachdeva Inc,2022,2,0,0,0,0,0,0,0,0,0,0,0,0,2.8,Low
+21,Morar and Sons,2021,2,0,0,1,1,0,1,0,0,0,1,0,0,100.0,Critical
+21,Morar and Sons,2022,2,0,0,1,1,0,0,0,0,0,1,0,0,54.8,High
+22,"Kari, Goyal and Contractor",2021,1,0,0,0,0,0,0,0,0,0,0,0,0,1.8,Low
+22,"Kari, Goyal and Contractor",2022,1,0,0,0,0,0,0,0,0,0,0,0,0,1.8,Low
+23,Handa-Tailor,2021,3,0,0,1,0,0,0,0,0,0,0,0,0,31.8,Medium
+23,Handa-Tailor,2022,3,0,0,1,0,0,0,0,0,0,0,1,0,43.8,Medium
+24,Naik PLC,2021,2,0,0,1,1,0,0,0,0,0,0,0,0,25.8,Low
+24,Naik PLC,2022,2,0,0,1,1,0,0,0,0,0,0,0,0,25.8,Low
+25,Sur LLC,2021,4,0,0,0,0,0,0,0,0,0,1,0,0,15.5,Low
+25,Sur LLC,2022,4,0,0,0,0,0,0,0,0,0,1,0,0,15.5,Low
+26,Jani Ltd,2021,5,1,0,0,0,0,0,0,1,0,1,0,0,46.8,Medium
+26,Jani Ltd,2022,5,1,0,0,0,0,1,0,1,0,1,0,0,100.0,Critical
+27,Dey-Bhatt,2021,7,1,0,0,0,0,0,0,1,0,1,0,0,37.8,Medium
+27,Dey-Bhatt,2022,7,1,0,0,0,0,0,0,1,0,1,0,0,37.8,Medium
+28,Kapadia-Gour,2021,4,0,0,0,0,0,0,0,0,0,1,0,0,29.2,Low
+28,Kapadia-Gour,2022,4,0,0,0,0,0,0,0,0,0,1,0,0,29.2,Low
+29,Bahri-Sami,2021,4,0,0,0,0,0,0,0,0,0,1,0,0,19.5,Low
+29,Bahri-Sami,2022,4,0,0,0,0,0,0,0,0,0,1,0,0,19.5,Low
+30,"Ratta, Saraf and Doctor",2021,1,1,0,1,0,0,0,0,0,0,1,0,0,43.5,Medium
+30,"Ratta, Saraf and Doctor",2022,1,1,0,1,0,0,0,0,0,0,1,0,0,43.5,Medium
+31,Ramakrishnan Inc,2021,0,1,0,0,0,0,0,0,1,1,1,0,0,66.1,High
+31,Ramakrishnan Inc,2022,0,0,0,0,0,0,0,0,1,1,1,0,0,45.8,Medium
+32,Suri-Chad,2021,5,0,0,1,1,1,0,0,0,0,1,0,0,77.8,Critical
+32,Suri-Chad,2022,5,0,0,1,1,1,0,0,0,0,1,1,0,89.8,Critical
+33,Char-Kalita,2021,4,0,0,1,1,0,0,0,0,0,1,0,0,52.2,High
+33,Char-Kalita,2022,4,0,0,1,1,0,0,0,0,0,1,0,0,52.2,High
+34,Golla Group,2021,1,0,0,0,0,0,0,0,0,0,1,0,0,29.0,Low
+34,Golla Group,2022,1,0,0,0,0,0,0,0,0,0,1,0,0,29.0,Low
+35,Gulati-Saraf,2021,4,0,0,0,0,0,0,0,0,0,0,0,0,1.8,Low
+35,Gulati-Saraf,2022,4,1,0,0,0,0,0,0,0,0,0,0,0,13.8,Low
+36,Chauhan-Jani,2021,3,0,0,0,0,0,0,0,1,0,0,0,0,29.5,Low
+36,Chauhan-Jani,2022,3,0,0,0,0,0,0,0,0,0,1,0,0,29.5,Low
+37,Sanghvi-Peri,2021,0,1,0,0,0,1,0,0,1,1,1,0,0,89.0,Critical
+37,Sanghvi-Peri,2022,0,1,0,0,0,1,0,0,1,1,1,1,0,100.0,Critical
+38,"Agrawal, Jain and Sane",2021,5,1,1,0,0,0,1,0,0,0,0,1,0,100.0,Critical
+38,"Agrawal, Jain and Sane",2022,5,0,0,0,0,0,0,0,0,0,0,0,0,21.0,Low
+39,Parmer-Ganesh,2021,0,0,0,1,1,0,0,0,1,1,1,0,0,64.2,High
+39,Parmer-Ganesh,2022,0,0,0,1,1,0,0,0,0,0,1,0,0,40.2,Medium
+40,Puri-Ramesh,2021,3,0,0,1,0,0,0,0,0,0,0,0,0,18.0,Low
+40,Puri-Ramesh,2022,3,0,0,1,0,0,0,0,0,0,0,0,0,18.0,Low
+41,Som-Mukherjee,2021,6,1,0,0,0,0,1,0,1,1,1,1,0,100.0,Critical
+41,Som-Mukherjee,2022,6,0,0,0,0,0,0,0,1,1,1,0,0,57.8,High
+42,"Kade, Bhatnagar and Bains",2021,4,0,0,0,0,1,0,0,0,0,0,0,0,39.8,Medium
+42,"Kade, Bhatnagar and Bains",2022,4,0,0,0,0,1,0,0,0,0,1,1,0,63.8,High
+43,Chatterjee-Bal,2021,4,0,0,0,0,1,0,0,0,0,1,0,0,56.8,High
+43,Chatterjee-Bal,2022,4,0,0,0,0,1,0,0,0,0,1,1,0,68.8,High
+44,Rattan Ltd,2021,7,0,0,0,0,0,0,0,0,0,1,0,0,19.8,Low
+44,Rattan Ltd,2022,7,0,0,0,0,0,0,0,1,0,0,0,0,19.8,Low
+45,Varkey-Dutt,2021,0,0,0,1,1,1,0,0,1,1,0,1,0,100.0,Critical
+45,Varkey-Dutt,2022,0,0,0,1,1,1,0,0,1,1,1,1,0,100.0,Critical
+46,Singhal-Mand,2021,4,0,0,0,0,1,1,1,0,0,0,1,0,100.0,Critical
+46,Singhal-Mand,2022,4,0,0,0,0,1,0,0,0,0,0,1,0,58.8,High
+47,Dayal-Bhatti,2021,4,0,0,0,0,0,0,0,0,0,0,0,0,2.0,Low
+47,Dayal-Bhatti,2022,4,0,0,0,0,0,0,0,0,0,0,0,0,2.0,Low
+48,Bala-Keer,2021,2,1,0,0,0,0,0,0,0,0,1,0,0,46.5,Medium
+48,Bala-Keer,2022,2,1,0,0,0,0,0,0,0,0,1,1,0,58.5,High
+49,"Trivedi, Sangha and Sani",2021,6,0,0,1,0,0,0,0,0,0,0,0,0,16.0,Low
+49,"Trivedi, Sangha and Sani",2022,6,0,0,1,0,0,0,0,1,0,0,0,0,28.0,Low
+50,Hayre PLC,2021,2,0,0,0,0,0,0,0,0,0,1,0,0,32.8,Medium
+50,Hayre PLC,2022,2,0,0,0,0,0,0,0,0,0,0,1,0,32.8,Medium

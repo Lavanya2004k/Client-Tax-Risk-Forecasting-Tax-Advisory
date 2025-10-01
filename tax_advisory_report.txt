@@ -1,0 +1,110 @@
+================================================================================
+TAX RISK FORECASTING & ADVISORY REPORT
+================================================================================
+Generated: 2025-08-28 19:02:15
+
+EXECUTIVE SUMMARY
+----------------------------------------
+Total Clients Analyzed: 50
+High Risk Clients: 28 (56.0%)
+Average Risk Score: 3.03
+
+PORTFOLIO RECOMMENDATIONS
+----------------------------------------
+1. Immediate review required for 28 high-risk clients
+2. Implement enhanced monitoring for clients with risk scores > 3.0
+3. Consider risk-based pricing for 56.0% of portfolio
+4. Develop automated early warning system based on identified risk factors
+
+HIGH RISK CLIENTS SUMMARY
+----------------------------------------
+Client: Suri-Chad
+  Risk Probability: 90.0%
+  Predicted Score: 5.88
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: Pandey, Pillay and Chakraborty
+  Risk Probability: 94.0%
+  Predicted Score: 5.27
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: Gole, Mani and Issac
+  Risk Probability: 91.0%
+  Predicted Score: 4.71
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: Varkey-Dutt
+  Risk Probability: 94.0%
+  Predicted Score: 4.62
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: Bala-Keer
+  Risk Probability: 98.0%
+  Predicted Score: 4.62
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: Dugar-Zacharia
+  Risk Probability: 92.0%
+  Predicted Score: 4.62
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: Patla-Palan
+  Risk Probability: 93.5%
+  Predicted Score: 4.57
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: More, Cherian and Bawa
+  Risk Probability: 94.5%
+  Predicted Score: 4.48
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: Som-Mukherjee
+  Risk Probability: 95.0%
+  Predicted Score: 4.48
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+Client: Bahri-Sami
+  Risk Probability: 91.5%
+  Predicted Score: 4.44
+  Priority: Critical
+  Concerns: High probability of audit risk, Multiple risk flags expected, Compliance issues likely
+
+CLIENT-SPECIFIC RECOMMENDATIONS
+----------------------------------------
+
+Suri-Chad:
+  • 🚨 URGENT: Immediate compliance review required
+  • 📞 Schedule meeting within 48 hours
+  • 📋 Comprehensive documentation audit needed
+
+Pandey, Pillay and Chakraborty:
+  • 🚨 URGENT: Immediate compliance review required
+  • 📞 Schedule meeting within 48 hours
+  • 📋 Comprehensive documentation audit needed
+
+Gole, Mani and Issac:
+  • 🚨 URGENT: Immediate compliance review required
+  • 📞 Schedule meeting within 48 hours
+  • 📋 Comprehensive documentation audit needed
+
+Varkey-Dutt:
+  • 🚨 URGENT: Immediate compliance review required
+  • 📞 Schedule meeting within 48 hours
+  • 📋 Comprehensive documentation audit needed
+
+Bala-Keer:
+  • 🚨 URGENT: Immediate compliance review required
+  • 📞 Schedule meeting within 48 hours
+  • 📋 Comprehensive documentation audit needed
+
+================================================================================
+End of Report

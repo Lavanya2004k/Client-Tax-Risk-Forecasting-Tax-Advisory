@@ -1,0 +1,251 @@
+ClientID,ClientName,Year,Industry,Turnover,Flag_High_Deduction_Ratio,Flag_Extreme_Deduction_Ratio,Flag_Deduction_Above_Industry_Norm,Flag_Extreme_Income_Volatility,Flag_Unusual_Income_Spike,Flag_Declining_Business,Flag_Chronic_Late_Filing,Flag_Critical_Filing_Delays,Flag_Poor_Compliance_Score,Flag_Critical_Compliance_Issues,Flag_Significant_Penalties,Flag_High_Cash_Transactions,Flag_Large_Business_Scrutiny,Flag_Increasing_Deduction_Aggressiveness,Flag_Deteriorating_Compliance,Flag_High_Risk_Industry,Total_Risk_Flags,Basic_Risk_Score,Extreme_Risk_Score,Overall_Risk_Score,Risk_Level,Audit_Priority_Score
+1,"Dixit, Krishnamurthy and Om",2019,Manufacturing,4376606.88,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+1,"Dixit, Krishnamurthy and Om",2020,Manufacturing,2603902.28,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+1,"Dixit, Krishnamurthy and Om",2021,Manufacturing,10665243.88,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+1,"Dixit, Krishnamurthy and Om",2022,Manufacturing,1080504.22,0,0,0,1,1,0,1,0,1,0,0,0,0,0,0,0,4,2,1,60,High,0
+1,"Dixit, Krishnamurthy and Om",2023,Manufacturing,24946875.69,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+2,Rao Inc,2019,Manufacturing,11671115.87,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+2,Rao Inc,2020,Manufacturing,11605827.09,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+2,Rao Inc,2021,Manufacturing,1721256.42,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+2,Rao Inc,2022,Manufacturing,8152361.79,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+2,Rao Inc,2023,Manufacturing,13373672.26,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+3,Boase Inc,2019,Finance,2016778.16,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+3,Boase Inc,2020,Finance,12842695.26,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+3,Boase Inc,2021,Finance,8042554.35,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+3,Boase Inc,2022,Finance,14499690.43,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+3,Boase Inc,2023,Finance,3198453.67,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+4,Buch-Brahmbhatt,2019,Pharmaceuticals,57499097.69,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+4,Buch-Brahmbhatt,2020,Pharmaceuticals,74031113.18,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+4,Buch-Brahmbhatt,2021,Pharmaceuticals,29242257.82,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+4,Buch-Brahmbhatt,2022,Pharmaceuticals,90713323.95,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+4,Buch-Brahmbhatt,2023,Pharmaceuticals,133250356.93,0,0,0,1,0,0,1,0,0,0,0,0,1,0,0,0,3,1,1,45,Medium,20
+5,"Tata, Basak and Grover",2019,Textiles,123963401.32,1,0,0,0,0,0,0,0,0,0,0,1,1,0,0,1,4,2,0,40,Medium,20
+5,"Tata, Basak and Grover",2020,Textiles,174438791.5,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,3,1,0,25,Low,20
+5,"Tata, Basak and Grover",2021,Textiles,177107428.34,1,0,0,0,0,0,0,0,1,0,1,1,1,0,0,1,6,3,0,60,High,35
+5,"Tata, Basak and Grover",2022,Textiles,252572733.49,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,3,1,0,25,Low,20
+5,"Tata, Basak and Grover",2023,Textiles,234833788.1,1,0,0,0,0,0,0,0,1,0,0,1,1,0,0,1,5,3,0,55,Medium,20
+6,"Hans, Karan and Varkey",2019,Pharmaceuticals,384285485.9,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,2,0,0,10,Low,35
+6,"Hans, Karan and Varkey",2020,Pharmaceuticals,252388357.74,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+6,"Hans, Karan and Varkey",2021,Pharmaceuticals,325764539.09,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,2,0,0,10,Low,35
+6,"Hans, Karan and Varkey",2022,Pharmaceuticals,440579712.27,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+6,"Hans, Karan and Varkey",2023,Pharmaceuticals,156605211.06,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+7,Guha LLC,2019,Finance,6962695.34,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+7,Guha LLC,2020,Finance,4608290.49,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+7,Guha LLC,2021,Finance,12466103.92,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+7,Guha LLC,2022,Finance,17922479.05,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+7,Guha LLC,2023,Finance,5241035.73,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+8,Narayan-Mukherjee,2019,Textiles,411439417.24,1,0,0,1,0,0,0,0,0,0,1,0,1,0,0,1,5,1,1,55,Medium,35
+8,Narayan-Mukherjee,2020,Textiles,133100879.53,1,0,0,1,0,0,0,0,1,0,1,0,1,0,0,1,6,2,1,70,High,35
+8,Narayan-Mukherjee,2021,Textiles,259151877.52,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+8,Narayan-Mukherjee,2022,Textiles,132164066.81,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,5,2,1,65,High,20
+8,Narayan-Mukherjee,2023,Textiles,471121981.69,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,5,2,1,65,High,20
+9,Pradhan-Sodhi,2019,Manufacturing,17371138.09,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+9,Pradhan-Sodhi,2020,Manufacturing,17164391.02,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+9,Pradhan-Sodhi,2021,Manufacturing,7051725.48,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+9,Pradhan-Sodhi,2022,Manufacturing,14171473.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+9,Pradhan-Sodhi,2023,Manufacturing,7391380.5,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+10,Date PLC,2019,Finance,6125705.0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+10,Date PLC,2020,Finance,8938999.7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+10,Date PLC,2021,Finance,6827132.43,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+10,Date PLC,2022,Finance,9461310.74,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+10,Date PLC,2023,Finance,10908908.14,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+11,Mander Group,2019,Pharmaceuticals,4597918.0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+11,Mander Group,2020,Pharmaceuticals,2549791.31,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+11,Mander Group,2021,Pharmaceuticals,6179608.43,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+11,Mander Group,2022,Pharmaceuticals,16970649.3,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+11,Mander Group,2023,Pharmaceuticals,10499576.81,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+12,Nigam Group,2019,Construction,383644900.69,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+12,Nigam Group,2020,Construction,170228347.97,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,5,2,1,65,High,20
+12,Nigam Group,2021,Construction,214510195.19,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,6,3,1,80,Critical,20
+12,Nigam Group,2022,Construction,443047663.5,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,6,3,1,80,Critical,20
+12,Nigam Group,2023,Construction,228577019.44,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+13,Mohanty and Sons,2019,Pharmaceuticals,524618152.63,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+13,Mohanty and Sons,2020,Pharmaceuticals,555811407.29,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+13,Mohanty and Sons,2021,Pharmaceuticals,248580923.17,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+13,Mohanty and Sons,2022,Pharmaceuticals,590244019.09,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+13,Mohanty and Sons,2023,Pharmaceuticals,576383569.35,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+14,Pau Inc,2019,Manufacturing,200903958.15,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,3,1,1,45,Medium,20
+14,Pau Inc,2020,Manufacturing,167473814.6,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,3,1,1,45,Medium,20
+14,Pau Inc,2021,Manufacturing,411272366.02,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,3,1,1,45,Medium,20
+14,Pau Inc,2022,Manufacturing,219915928.6,1,0,0,1,0,0,0,0,1,0,1,0,1,0,0,0,5,2,1,65,High,35
+14,Pau Inc,2023,Manufacturing,231077927.4,1,0,0,1,0,0,0,0,1,0,1,0,1,0,0,0,5,2,1,65,High,35
+15,"Mitra, Sekhon and Halder",2019,Construction,267245526.67,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+15,"Mitra, Sekhon and Halder",2020,Construction,225198896.65,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,6,3,1,80,Critical,20
+15,"Mitra, Sekhon and Halder",2021,Construction,227283952.11,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,5,2,1,65,High,20
+15,"Mitra, Sekhon and Halder",2022,Construction,523667851.81,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,6,3,1,80,Critical,20
+15,"Mitra, Sekhon and Halder",2023,Construction,353760898.81,1,0,0,1,0,0,0,0,1,1,1,1,1,0,0,1,8,3,2,100,Critical,65
+16,Kannan LLC,2019,Healthcare,21569982.94,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+16,Kannan LLC,2020,Healthcare,5439473.34,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+16,Kannan LLC,2021,Healthcare,13272943.18,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+16,Kannan LLC,2022,Healthcare,8811061.39,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+16,Kannan LLC,2023,Healthcare,28741535.29,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+17,Kari-Bhandari,2019,Healthcare,167427392.74,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+17,Kari-Bhandari,2020,Healthcare,136730750.3,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+17,Kari-Bhandari,2021,Healthcare,173939686.89,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,2,0,0,10,Low,35
+17,Kari-Bhandari,2022,Healthcare,282506311.47,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+17,Kari-Bhandari,2023,Healthcare,241114614.55,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+18,"Sanghvi, Deep and Bassi",2019,Finance,229130210.28,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+18,"Sanghvi, Deep and Bassi",2020,Finance,317193194.84,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,3,0,1,35,Low,35
+18,"Sanghvi, Deep and Bassi",2021,Finance,156536855.21,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+18,"Sanghvi, Deep and Bassi",2022,Finance,718172748.76,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+18,"Sanghvi, Deep and Bassi",2023,Finance,206656940.71,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+19,"Narayanan, Patla and Mohan",2019,IT,48703817.81,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+19,"Narayanan, Patla and Mohan",2020,IT,39610583.23,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+19,"Narayanan, Patla and Mohan",2021,IT,65246443.45,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+19,"Narayanan, Patla and Mohan",2022,IT,70236135.19,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+19,"Narayanan, Patla and Mohan",2023,IT,36181556.86,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+20,Yadav-Srinivas,2019,Healthcare,24403002.37,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+20,Yadav-Srinivas,2020,Healthcare,11468643.21,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+20,Yadav-Srinivas,2021,Healthcare,3800542.99,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+20,Yadav-Srinivas,2022,Healthcare,10535395.63,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+20,Yadav-Srinivas,2023,Healthcare,4830203.36,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+21,Raj-Prabhakar,2019,Retail,48825410.8,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,3,1,1,45,Medium,0
+21,Raj-Prabhakar,2020,Retail,75869077.11,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,3,1,1,45,Medium,0
+21,Raj-Prabhakar,2021,Retail,25244579.64,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,3,1,1,45,Medium,0
+21,Raj-Prabhakar,2022,Retail,67311266.12,1,0,0,1,0,0,0,0,1,0,1,0,0,0,0,1,5,2,1,65,High,15
+21,Raj-Prabhakar,2023,Retail,74402613.85,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,3,1,1,45,Medium,0
+22,"Gulati, Pingle and Shere",2019,Finance,523388902.6,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+22,"Gulati, Pingle and Shere",2020,Finance,244857811.92,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+22,"Gulati, Pingle and Shere",2021,Finance,171346840.08,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+22,"Gulati, Pingle and Shere",2022,Finance,317331874.95,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+22,"Gulati, Pingle and Shere",2023,Finance,346423859.85,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+23,"Gole, Lala and Madan",2019,Construction,74506183.17,1,1,0,1,0,0,1,0,0,0,0,0,0,0,0,1,5,2,2,85,Critical,25
+23,"Gole, Lala and Madan",2020,Construction,37618791.85,1,1,0,1,0,0,1,0,1,0,1,0,0,0,0,1,7,3,2,100,Critical,40
+23,"Gole, Lala and Madan",2021,Construction,50756497.88,1,1,0,1,0,0,1,0,1,1,0,1,0,0,0,1,8,4,3,100,Critical,55
+23,"Gole, Lala and Madan",2022,Construction,120167097.55,1,1,0,1,0,0,1,0,1,1,0,1,1,0,0,1,9,4,3,100,Critical,75
+23,"Gole, Lala and Madan",2023,Construction,71191164.68,1,1,0,1,0,0,1,0,1,0,1,0,0,0,0,1,7,3,2,100,Critical,40
+24,Wali Group,2019,Finance,20352664.74,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+24,Wali Group,2020,Finance,3514825.35,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+24,Wali Group,2021,Finance,1856582.31,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+24,Wali Group,2022,Finance,12499405.09,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+24,Wali Group,2023,Finance,13990056.3,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+25,Chand-Dara,2019,Textiles,221451821.99,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,6,3,1,80,Critical,20
+25,Chand-Dara,2020,Textiles,122412260.31,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,6,3,1,80,Critical,20
+25,Chand-Dara,2021,Textiles,66828260.53,1,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,4,2,1,60,High,0
+25,Chand-Dara,2022,Textiles,264116388.45,1,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,5,2,1,65,High,20
+25,Chand-Dara,2023,Textiles,368733286.72,1,0,0,1,0,0,0,0,1,0,1,0,1,0,0,1,6,2,1,70,High,35
+26,Dar PLC,2019,Construction,17595536.21,1,1,0,1,1,0,0,0,1,0,0,0,0,0,0,1,6,2,2,90,Critical,25
+26,Dar PLC,2020,Construction,7042594.05,1,1,0,1,1,0,0,0,1,0,0,0,0,0,0,1,6,2,2,90,Critical,25
+26,Dar PLC,2021,Construction,19656318.33,1,1,0,1,1,0,0,0,1,1,1,1,0,0,0,1,9,3,3,100,Critical,70
+26,Dar PLC,2022,Construction,1171609.87,1,1,0,1,1,0,0,0,1,0,0,0,0,0,0,1,6,2,2,90,Critical,25
+26,Dar PLC,2023,Construction,29857237.17,1,1,0,1,1,0,0,0,1,0,0,0,0,0,0,1,6,2,2,90,Critical,25
+27,Ratti-Majumdar,2019,Textiles,392616693.83,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+27,Ratti-Majumdar,2020,Textiles,114445143.41,1,0,0,1,0,0,0,0,1,0,1,1,1,0,0,1,7,3,1,85,Critical,35
+27,Ratti-Majumdar,2021,Textiles,139863721.69,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+27,Ratti-Majumdar,2022,Textiles,267710060.16,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+27,Ratti-Majumdar,2023,Textiles,390412887.24,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+28,"Mukhopadhyay, Kalla and Misra",2019,IT,11221516.65,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+28,"Mukhopadhyay, Kalla and Misra",2020,IT,22602706.87,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+28,"Mukhopadhyay, Kalla and Misra",2021,IT,4916482.08,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+28,"Mukhopadhyay, Kalla and Misra",2022,IT,9655770.03,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+28,"Mukhopadhyay, Kalla and Misra",2023,IT,4439646.8,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,25,Low,0
+29,Shan-Mital,2019,Retail,5201904.15,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,1,4,1,1,50,Medium,0
+29,Shan-Mital,2020,Retail,1995953.12,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,3,0,1,35,Low,0
+29,Shan-Mital,2021,Retail,10127520.23,0,0,0,1,1,0,0,0,0,0,0,1,0,0,0,1,4,1,1,50,Medium,0
+29,Shan-Mital,2022,Retail,3187752.95,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,3,0,1,35,Low,0
+29,Shan-Mital,2023,Retail,21982795.87,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,1,3,0,1,35,Low,0
+30,"Yohannan, Shan and Prabhu",2019,Manufacturing,14186136.49,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+30,"Yohannan, Shan and Prabhu",2020,Manufacturing,14085618.24,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+30,"Yohannan, Shan and Prabhu",2021,Manufacturing,10856533.34,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+30,"Yohannan, Shan and Prabhu",2022,Manufacturing,13613380.6,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+30,"Yohannan, Shan and Prabhu",2023,Manufacturing,19355969.21,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+31,"Sem, Chana and Dugar",2019,Retail,24657505.81,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,30,Low,0
+31,"Sem, Chana and Dugar",2020,Retail,67267021.91,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,30,Low,0
+31,"Sem, Chana and Dugar",2021,Retail,40803681.46,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,30,Low,0
+31,"Sem, Chana and Dugar",2022,Retail,37620401.83,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,30,Low,0
+31,"Sem, Chana and Dugar",2023,Retail,98501390.64,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,30,Low,0
+32,Lad and Sons,2019,IT,116318978.86,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,3,0,1,35,Low,20
+32,Lad and Sons,2020,IT,71293621.87,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+32,Lad and Sons,2021,IT,43696153.79,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+32,Lad and Sons,2022,IT,32431754.76,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,2,0,1,30,Low,0
+32,Lad and Sons,2023,IT,199619458.68,0,0,0,1,1,0,0,0,0,0,0,0,1,0,0,0,3,0,1,35,Low,20
+33,Bhardwaj-Iyengar,2019,Construction,6002660.93,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1,5,2,2,85,Critical,25
+33,Bhardwaj-Iyengar,2020,Construction,5223478.98,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1,5,2,2,85,Critical,25
+33,Bhardwaj-Iyengar,2021,Construction,2439573.35,1,1,0,1,0,0,0,0,1,0,0,0,0,0,0,1,5,2,2,85,Critical,25
+33,Bhardwaj-Iyengar,2022,Construction,15359458.33,1,1,0,1,0,0,0,0,1,0,0,1,0,0,0,1,6,3,2,100,Critical,25
+33,Bhardwaj-Iyengar,2023,Construction,3834047.46,1,1,0,1,0,0,0,0,1,0,0,1,0,0,0,1,6,3,2,100,Critical,25
+34,"Nair, Subramanian and Naidu",2019,Textiles,353291839.48,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,3,1,0,25,Low,20
+34,"Nair, Subramanian and Naidu",2020,Textiles,166809597.21,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,3,1,0,25,Low,20
+34,"Nair, Subramanian and Naidu",2021,Textiles,193259232.71,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,3,1,0,25,Low,20
+34,"Nair, Subramanian and Naidu",2022,Textiles,224729133.14,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,3,1,0,25,Low,20
+34,"Nair, Subramanian and Naidu",2023,Textiles,131776859.79,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,3,1,0,25,Low,20
+35,"Bhandari, Chana and Chand",2019,IT,715247341.27,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,3,1,0,25,Low,35
+35,"Bhandari, Chana and Chand",2020,IT,297226314.93,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+35,"Bhandari, Chana and Chand",2021,IT,490722057.57,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+35,"Bhandari, Chana and Chand",2022,IT,678958042.47,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+35,"Bhandari, Chana and Chand",2023,IT,673502015.89,0,0,0,0,0,0,1,0,0,0,1,0,1,0,0,0,3,1,0,25,Low,35
+36,Luthra-Mutti,2019,Pharmaceuticals,176144462.84,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+36,Luthra-Mutti,2020,Pharmaceuticals,555274895.29,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+36,Luthra-Mutti,2021,Pharmaceuticals,150285242.06,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+36,Luthra-Mutti,2022,Pharmaceuticals,158572762.72,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+36,Luthra-Mutti,2023,Pharmaceuticals,394901433.62,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,3,0,1,35,Low,35
+37,Sura Ltd,2019,Pharmaceuticals,213591017.76,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+37,Sura Ltd,2020,Pharmaceuticals,146251897.91,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+37,Sura Ltd,2021,Pharmaceuticals,134183102.38,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,3,0,1,35,Low,35
+37,Sura Ltd,2022,Pharmaceuticals,679197766.33,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+37,Sura Ltd,2023,Pharmaceuticals,229686729.79,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,3,0,1,35,Low,35
+38,Sankaran Ltd,2019,Pharmaceuticals,84067058.65,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+38,Sankaran Ltd,2020,Pharmaceuticals,76666799.56,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+38,Sankaran Ltd,2021,Pharmaceuticals,63221786.35,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+38,Sankaran Ltd,2022,Pharmaceuticals,107918270.08,1,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+38,Sankaran Ltd,2023,Pharmaceuticals,41328017.38,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+39,Sandal-Parsa,2019,Manufacturing,6047370.77,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+39,Sandal-Parsa,2020,Manufacturing,12098272.1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+39,Sandal-Parsa,2021,Manufacturing,2039782.63,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+39,Sandal-Parsa,2022,Manufacturing,7250442.21,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+39,Sandal-Parsa,2023,Manufacturing,17526248.52,1,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,3,1,1,45,Medium,0
+40,"Agarwal, Ahluwalia and Ghosh",2019,Retail,23379072.02,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,4,2,1,60,High,0
+40,"Agarwal, Ahluwalia and Ghosh",2020,Retail,63513995.86,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,4,2,1,60,High,0
+40,"Agarwal, Ahluwalia and Ghosh",2021,Retail,43686142.6,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,4,2,1,60,High,0
+40,"Agarwal, Ahluwalia and Ghosh",2022,Retail,97626216.34,1,0,0,1,0,0,1,0,0,0,1,0,0,0,0,1,5,2,1,65,High,15
+40,"Agarwal, Ahluwalia and Ghosh",2023,Retail,54961351.44,1,0,0,1,0,0,1,0,0,0,0,0,0,0,0,1,4,2,1,60,High,0
+41,Andra-Raghavan,2019,Healthcare,572216312.56,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+41,Andra-Raghavan,2020,Healthcare,323006133.76,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+41,Andra-Raghavan,2021,Healthcare,298397940.58,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+41,Andra-Raghavan,2022,Healthcare,519182310.21,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+41,Andra-Raghavan,2023,Healthcare,390353381.52,0,0,0,0,0,0,1,0,0,0,0,0,1,0,0,0,2,1,0,20,Low,20
+42,"Choudhury, Nadig and Mahal",2019,Healthcare,54442443.81,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+42,"Choudhury, Nadig and Mahal",2020,Healthcare,94444288.74,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+42,"Choudhury, Nadig and Mahal",2021,Healthcare,76523950.39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+42,"Choudhury, Nadig and Mahal",2022,Healthcare,84214838.39,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+42,"Choudhury, Nadig and Mahal",2023,Healthcare,141285585.98,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+43,"Bhattacharyya, Chowdhury and Mani",2019,Textiles,100371336.9,1,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,6,3,1,80,Critical,20
+43,"Bhattacharyya, Chowdhury and Mani",2020,Textiles,205419501.95,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+43,"Bhattacharyya, Chowdhury and Mani",2021,Textiles,125233323.05,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+43,"Bhattacharyya, Chowdhury and Mani",2022,Textiles,131449748.61,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+43,"Bhattacharyya, Chowdhury and Mani",2023,Textiles,273576473.51,1,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,4,1,1,50,Medium,20
+44,Raval-Murthy,2019,IT,11900242.51,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+44,Raval-Murthy,2020,IT,8682720.34,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+44,Raval-Murthy,2021,IT,7154636.36,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+44,Raval-Murthy,2022,IT,14287399.41,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+44,Raval-Murthy,2023,IT,9692587.25,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+45,Khalsa LLC,2019,Healthcare,302186539.51,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,2,0,0,10,Low,35
+45,Khalsa LLC,2020,Healthcare,284741230.57,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+45,Khalsa LLC,2021,Healthcare,340173341.77,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,2,0,0,10,Low,35
+45,Khalsa LLC,2022,Healthcare,168441319.88,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+45,Khalsa LLC,2023,Healthcare,281982675.83,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+46,Din PLC,2019,Retail,70046713.61,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,30,Low,0
+46,Din PLC,2020,Retail,18206565.66,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,30,Low,0
+46,Din PLC,2021,Retail,37556280.92,0,0,0,1,0,0,0,0,0,0,1,0,0,0,0,1,3,0,1,35,Low,15
+46,Din PLC,2022,Retail,61331356.77,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,2,0,1,30,Low,0
+46,Din PLC,2023,Retail,136950899.97,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,1,4,0,1,40,Medium,35
+47,"Chadha, Baral and Rajan",2019,IT,169956019.07,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+47,"Chadha, Baral and Rajan",2020,IT,257026229.73,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,3,0,1,35,Low,35
+47,"Chadha, Baral and Rajan",2021,IT,197267127.32,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,3,0,1,35,Low,35
+47,"Chadha, Baral and Rajan",2022,IT,829652140.94,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,2,0,1,30,Low,20
+47,"Chadha, Baral and Rajan",2023,IT,907760835.78,0,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,3,0,1,35,Low,35
+48,Sidhu-Chopra,2019,Pharmaceuticals,26189155.22,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+48,Sidhu-Chopra,2020,Pharmaceuticals,18033404.51,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+48,Sidhu-Chopra,2021,Pharmaceuticals,10791300.04,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+48,Sidhu-Chopra,2022,Pharmaceuticals,20049479.31,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+48,Sidhu-Chopra,2023,Pharmaceuticals,18897579.26,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,15,Low,0
+49,"Parekh, Ben and Palla",2019,Pharmaceuticals,99594441.72,1,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,3,1,1,45,Medium,15
+49,"Parekh, Ben and Palla",2020,Pharmaceuticals,69866761.85,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+49,"Parekh, Ben and Palla",2021,Pharmaceuticals,39693053.67,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+49,"Parekh, Ben and Palla",2022,Pharmaceuticals,80462297.01,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+49,"Parekh, Ben and Palla",2023,Pharmaceuticals,49737805.82,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,1,1,40,Medium,0
+50,Bala LLC,2019,Finance,28531353.47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+50,Bala LLC,2020,Finance,45712459.78,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+50,Bala LLC,2021,Finance,64120016.15,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
+50,Bala LLC,2022,Finance,111856090.96,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,5,Low,20
+50,Bala LLC,2023,Finance,57997015.37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,Low,0
